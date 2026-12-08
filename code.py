@@ -9,7 +9,7 @@ def reverse_list(lst):
 
 
 def main():
-    nums = [1, 2, 3, 4, 5]
+    nums = [1, 2, 3, 4, 5,6,7]
     print("Original:", nums)
 
     # 1. Manual two-pointer (in place)
