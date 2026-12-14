@@ -1,0 +1,5 @@
+n = int(input("Enter no: "))
+name = input("Enter name: ")
+arr = list(map(int, input().split()))
+print(n)
+print(arr)
